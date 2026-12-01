@@ -1,5 +1,7 @@
 # [Sixia "Leask" Huang](https://leaskh.com)
 
+<img width="460" height="460" alt="233022" src="https://github.com/user-attachments/assets/ae28786f-b297-49e0-9b5d-e9a011651287" />
+
 - he/him, YOB 1984
 - Ottawa, ON, Canada
 - Bachelor of Economics, SCNU, China
